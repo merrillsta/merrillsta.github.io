@@ -1,0 +1,1024 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲14xxxx_亚洲14xxxx视频品牌_亚洲原创影像社区</title>
+<meta name="description" content="亚洲14xxxx是一家专注亚洲原创影像的视频品牌，提供剧情短片、纪录档案、创作者访谈、榜单与社区评论，适合关注亚洲影像创作与内容趋势的观众与从业者。">
+<meta name="keywords" content="亚洲原创短片,纪录影像档案,创作者访谈,亚洲影像榜单,视频社区评论">
+<style>
+:root{
+  --bg:#0d1117;
+  --panel:#151b24;
+  --panel-2:#1b232f;
+  --line:#28323f;
+  --text:#e8edf3;
+  --muted:#93a1b1;
+  --dim:#6d7c8d;
+  --brand:#e5533d;
+  --brand-2:#f0a05a;
+  --accent:#3fb6a8;
+  --radius:14px;
+  --radius-sm:8px;
+  --shadow:0 8px 28px rgba(0,0,0,.35);
+  --max:1360px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:112px}
+body{
+  margin:0;font-family:var(--font);background:var(--bg);color:var(--text);
+  line-height:1.7;font-size:15px;-webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px;border-radius:4px}
+
+/* ---------- sticky top ---------- */
+.topbar-wrap{position:sticky;top:0;z-index:60}
+.notice{
+  background:linear-gradient(90deg,#7c2a1d,#b5442c 55%,#7c2a1d);
+  color:#ffe9e2;font-size:13px;letter-spacing:.2px;
+}
+.notice-inner{
+  max-width:var(--max);margin:0 auto;padding:7px 20px;
+  display:flex;align-items:center;gap:12px;flex-wrap:wrap;
+}
+.notice b{color:#fff}
+.notice .dot{width:6px;height:6px;border-radius:50%;background:#ffe9e2;flex:none;animation:pulse 2.4s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.notice a{margin-left:auto;border-bottom:1px solid rgba(255,233,226,.5);white-space:nowrap}
+
+header.site-head{
+  background:rgba(13,17,23,.94);backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{
+  max-width:var(--max);margin:0 auto;padding:12px 20px;
+  display:flex;align-items:center;gap:22px;
+}
+.brand{display:flex;align-items:center;gap:10px;flex:none}
+.brand-mark{width:38px;height:38px;flex:none}
+.brand-text{font-size:18px;font-weight:800;letter-spacing:.4px}
+.brand-text span{color:var(--brand)}
+nav.main-nav{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+nav.main-nav a{
+  font-size:14px;color:var(--muted);padding:6px 10px;border-radius:20px;transition:.18s;
+}
+nav.main-nav a:hover{color:var(--text);background:var(--panel-2)}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search-box{position:relative}
+.search-box input{
+  width:200px;background:var(--panel);border:1px solid var(--line);color:var(--text);
+  border-radius:20px;padding:7px 14px;font-size:13px;font-family:inherit;
+}
+.search-box input::placeholder{color:var(--dim)}
+.search-box input:focus{border-color:var(--brand);outline:none}
+.btn{
+  display:inline-flex;align-items:center;gap:6px;border-radius:20px;
+  padding:8px 16px;font-size:13.5px;font-weight:600;border:1px solid transparent;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#f0603f}
+.btn-ghost{border-color:var(--line);color:var(--muted);background:transparent}
+.btn-ghost:hover{color:var(--text);border-color:var(--muted)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;border-bottom:1px solid var(--line);
+  background:radial-gradient(1100px 460px at 78% -10%,rgba(229,83,61,.22),transparent 62%),
+             radial-gradient(800px 400px at 8% 110%,rgba(63,182,168,.14),transparent 60%),
+             #0c1117;
+}
+.hero-inner{
+  max-width:var(--max);margin:0 auto;padding:56px 20px 60px;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12.5px;letter-spacing:2px;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:18px;
+}
+.eyebrow::before{content:"";width:26px;height:1px;background:var(--brand-2)}
+h1{font-size:clamp(30px,4.2vw,50px);letter-spacing:-.5px;margin-bottom:18px}
+h1 em{font-style:normal;color:var(--brand)}
+.hero-desc{color:var(--muted);font-size:15.5px;max-width:520px;margin-bottom:26px}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+.hero-stats{display:flex;gap:34px;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:22px;color:var(--text);font-weight:800}
+.hero-stats div span{font-size:12.5px;color:var(--dim);letter-spacing:.5px}
+.hero-art{position:relative;aspect-ratio:1/1;max-width:430px;margin-left:auto;justify-self:end}
+.hero-art svg{width:100%;height:100%}
+.hero-tag{
+  position:absolute;background:rgba(21,27,36,.92);border:1px solid var(--line);
+  border-radius:10px;padding:8px 13px;font-size:12.5px;box-shadow:var(--shadow);
+  display:flex;align-items:center;gap:7px;
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none}
+.hero-tag.t1{top:6%;left:-4%}
+.hero-tag.t2{bottom:14%;right:-2%}
+.hero-tag.t3{bottom:44%;left:-8%}
+
+/* ---------- layout ---------- */
+.layout{
+  max-width:var(--max);margin:0 auto;padding:40px 20px 70px;
+  display:grid;grid-template-columns:200px minmax(0,1fr) 268px;gap:34px;
+  align-items:start;
+}
+aside.side-left{position:sticky;top:112px}
+aside.side-right{position:sticky;top:112px;display:flex;flex-direction:column;gap:22px}
+
+.side-title{
+  font-size:12px;letter-spacing:1.6px;color:var(--dim);text-transform:uppercase;
+  margin-bottom:12px;font-weight:700;
+}
+.chan-list{display:flex;flex-direction:column;gap:2px}
+.chan-list a{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
+  padding:9px 12px;border-radius:var(--radius-sm);font-size:14px;color:var(--muted);
+  border-left:2px solid transparent;transition:.16s;
+}
+.chan-list a:hover{background:var(--panel);color:var(--text);border-left-color:var(--brand)}
+.chan-list a b{font-size:11.5px;color:var(--dim);font-weight:600}
+.chan-list a:hover b{color:var(--brand-2)}
+
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px 16px 14px;
+}
+.side-card h3{font-size:14px;margin-bottom:12px;display:flex;align-items:center;gap:7px}
+.side-card h3::before{content:"";width:3px;height:13px;background:var(--brand);border-radius:2px}
+
+.rank-list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.rank-list li:last-child{border-bottom:0}
+.rank-list .num{
+  flex:none;width:20px;height:20px;border-radius:6px;background:var(--panel-2);
+  color:var(--dim);font-size:11.5px;font-weight:700;display:grid;place-items:center;margin-top:2px;
+}
+.rank-list li:nth-child(1) .num{background:var(--brand);color:#fff}
+.rank-list li:nth-child(2) .num{background:#b5442c;color:#fff}
+.rank-list li:nth-child(3) .num{background:#7c3a2b;color:#ffd9cf}
+.rank-list a{flex:1;min-width:0;color:var(--text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rank-list a:hover{color:var(--brand-2)}
+.rank-list small{display:block;color:var(--dim);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.update-mini li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:13px}
+.update-mini li:last-child{border-bottom:0}
+.update-mini .u-time{font-size:11.5px;color:var(--accent);letter-spacing:.4px}
+.update-mini .u-name{color:var(--text);font-weight:600;display:block;margin-top:1px}
+.update-mini .u-note{color:var(--dim);font-size:12.5px}
+
+/* ---------- main content blocks ---------- */
+.block{margin-bottom:52px;scroll-margin-top:112px}
+.block-head{margin-bottom:22px}
+.block-head h2{font-size:22px;letter-spacing:-.2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.block-head h2 .idx{
+  font-size:12px;color:var(--brand-2);border:1px solid rgba(240,160,90,.4);
+  border-radius:5px;padding:2px 7px;font-weight:700;letter-spacing:1px;
+}
+.block-head p{color:var(--muted);font-size:14px;margin-top:8px;max-width:720px}
+.block-head .more{font-size:13px;color:var(--brand-2);margin-left:auto;white-space:nowrap}
+.block-head .more:hover{text-decoration:underline}
+
+.lead-text{color:var(--muted);font-size:15px;line-height:1.85}
+.lead-text p+p{margin-top:14px}
+.lead-text strong{color:var(--text);font-weight:600}
+
+/* cards grid */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.2s;
+}
+.card:hover{border-color:#3a4757;transform:translateY(-3px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--panel-2)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .badge{
+  position:absolute;top:10px;left:10px;background:rgba(13,17,23,.82);
+  border:1px solid var(--line);color:var(--brand-2);font-size:11.5px;
+  padding:2px 8px;border-radius:20px;letter-spacing:.5px;backdrop-filter:blur(4px);
+}
+.card .heat{
+  position:absolute;bottom:10px;right:10px;background:rgba(229,83,61,.9);color:#fff;
+  font-size:11.5px;padding:2px 8px;border-radius:20px;font-weight:600;
+}
+.card-body{padding:14px 15px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.card-body h3{font-size:15.5px}
+.card-body h3 a:hover{color:var(--brand-2)}
+.card-body .desc{font-size:13px;color:var(--muted);line-height:1.65;flex:1}
+.tagrow{display:flex;flex-wrap:wrap;gap:6px}
+.tag{
+  font-size:11.5px;color:var(--dim);background:var(--panel-2);border:1px solid var(--line);
+  border-radius:5px;padding:2px 7px;
+}
+.tag.hot{color:var(--brand-2);border-color:rgba(240,160,90,.35)}
+.card-meta{display:flex;justify-content:space-between;font-size:11.5px;color:var(--dim);border-top:1px dashed var(--line);padding-top:9px}
+
+/* update list */
+.update-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 26px}
+.update-item{
+  display:flex;gap:12px;padding:13px 0;border-bottom:1px dashed var(--line);align-items:flex-start;
+}
+.update-item .u-dot{
+  flex:none;width:34px;height:34px;border-radius:9px;background:var(--panel-2);
+  border:1px solid var(--line);display:grid;place-items:center;font-size:12px;
+  color:var(--brand-2);font-weight:700;
+}
+.update-item .u-main{flex:1;min-width:0}
+.update-item .u-main strong{font-size:14px;font-weight:600;display:block}
+.update-item .u-main strong a:hover{color:var(--brand-2)}
+.update-item .u-main span{font-size:12.5px;color:var(--muted);display:block;margin-top:2px}
+.update-item time{font-size:11.5px;color:var(--dim);flex:none;white-space:nowrap}
+
+/* category chips */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat-chip{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px;display:flex;flex-direction:column;gap:4px;transition:.18s;
+}
+.cat-chip:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat-chip b{font-size:14.5px}
+.cat-chip small{font-size:12px;color:var(--dim)}
+
+/* deep read */
+.read-wrap{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:28px 30px;font-size:15px;color:var(--muted);line-height:1.9;
+}
+.read-wrap h3{font-size:17px;color:var(--text);margin:26px 0 10px}
+.read-wrap h3:first-child{margin-top:0}
+.read-wrap p+p{margin-top:12px}
+.read-wrap strong{color:var(--text);font-weight:600}
+.read-wrap ul{margin:10px 0 4px;display:flex;flex-direction:column;gap:8px}
+.read-wrap ul li{position:relative;padding-left:18px}
+.read-wrap ul li::before{content:"";position:absolute;left:4px;top:.72em;width:5px;height:5px;border-radius:50%;background:var(--brand)}
+
+/* guide steps */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;counter-reset:st}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px 18px 18px 58px;position:relative;
+}
+.step::before{
+  counter-increment:st;content:counter(st,decimal-leading-zero);
+  position:absolute;left:16px;top:16px;font-size:14px;font-weight:800;
+  color:var(--brand);background:rgba(229,83,61,.12);border:1px solid rgba(229,83,61,.3);
+  width:30px;height:30px;border-radius:8px;display:grid;place-items:center;
+}
+.step h4{font-size:15px;margin-bottom:6px}
+.step p{font-size:13.5px;color:var(--muted)}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:10px}
+details.faq{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:0 16px;transition:.18s;
+}
+details.faq[open]{border-color:#3a4757;background:var(--panel-2)}
+details.faq summary{
+  list-style:none;cursor:pointer;padding:14px 30px 14px 0;font-size:14.5px;
+  font-weight:600;position:relative;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);
+  color:var(--brand-2);font-size:19px;font-weight:400;transition:.2s;
+}
+details.faq[open] summary::after{content:"−"}
+details.faq .faq-a{padding:0 0 15px;font-size:13.5px;color:var(--muted);line-height:1.8;border-top:1px dashed var(--line);padding-top:12px}
+
+/* comments */
+.comment-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.comment{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);
+  padding:14px 16px;display:flex;flex-direction:column;gap:8px;
+}
+.comment .c-top{display:flex;align-items:center;gap:9px}
+.avatar{
+  width:28px;height:28px;border-radius:50%;flex:none;display:grid;place-items:center;
+  font-size:12px;font-weight:700;color:#fff;
+}
+.comment .c-name{font-size:13.5px;font-weight:600}
+.comment .c-ref{font-size:11.5px;color:var(--dim);margin-left:auto}
+.comment p{font-size:13px;color:var(--muted);line-height:1.7}
+
+/* news */
+.news-list{display:flex;flex-direction:column;gap:0}
+.news-item{
+  display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0;
+  border-bottom:1px dashed var(--line);align-items:center;
+}
+.news-item:first-child{padding-top:0}
+.news-item:last-child{border-bottom:0}
+.news-item img{width:96px;height:64px;object-fit:cover;border-radius:8px;border:1px solid var(--line)}
+.news-item h4{font-size:14.5px;margin-bottom:4px}
+.news-item h4 a:hover{color:var(--brand-2)}
+.news-item p{font-size:12.5px;color:var(--dim);line-height:1.6}
+.news-item time{font-size:11.5px;color:var(--accent);margin-right:8px}
+
+/* related tags */
+.rel-tags{display:flex;flex-wrap:wrap;gap:10px}
+.rel-tags a{
+  border:1px solid var(--line);background:var(--panel);border-radius:22px;
+  padding:7px 15px;font-size:13.5px;color:var(--muted);transition:.16s;
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--text);background:var(--panel-2)}
+
+/* timeline */
+.timeline{position:relative;padding-left:22px}
+.timeline::before{content:"";position:absolute;left:5px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 20px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-21px;top:6px;width:9px;height:9px;border-radius:50%;
+  background:var(--bg);border:2px solid var(--brand);
+}
+.tl-item .tl-year{font-size:12px;color:var(--brand-2);letter-spacing:1px;font-weight:700}
+.tl-item h4{font-size:14.5px;margin:3px 0 4px}
+.tl-item p{font-size:13px;color:var(--muted)}
+
+/* search feedback */
+#searchFeedback{
+  display:none;font-size:13px;color:var(--brand-2);margin-bottom:16px;padding:10px 14px;
+  border:1px dashed rgba(240,160,90,.4);border-radius:8px;background:rgba(240,160,90,.06);
+}
+#searchFeedback.show{display:block}
+.is-hidden{display:none!important}
+
+/* footer */
+footer.site-foot{
+  border-top:1px solid var(--line);background:#0a0e13;margin-top:20px;
+}
+.foot-inner{max-width:var(--max);margin:0 auto;padding:46px 20px 26px}
+.foot-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:34px;margin-bottom:36px}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{font-size:13px;color:var(--dim);max-width:300px;line-height:1.75}
+.foot-col h4{font-size:13px;color:var(--text);margin-bottom:12px;letter-spacing:.5px}
+.foot-col a{display:block;font-size:13px;color:var(--dim);padding:4px 0}
+.foot-col a:hover{color:var(--brand-2)}
+.foot-bottom{
+  border-top:1px solid var(--line);padding-top:18px;display:flex;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;font-size:12px;color:var(--dim);
+}
+.foot-bottom .fb-links{display:flex;gap:16px;flex-wrap:wrap}
+
+/* responsive */
+@media (max-width:1180px){
+  .layout{grid-template-columns:180px minmax(0,1fr);gap:28px}
+  aside.side-right{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+  .hero-art{max-width:330px;margin:0 auto;justify-self:center}
+  .hero-tag.t1,.hero-tag.t3{display:none}
+  .layout{grid-template-columns:minmax(0,1fr)}
+  aside.side-left{position:static;order:2}
+  .chan-list{flex-direction:row;flex-wrap:wrap}
+  .chan-list a{border-left:0;border:1px solid var(--line);flex:none}
+  .chan-list a:hover{border-color:var(--brand)}
+  .cat-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-top{grid-template-columns:1fr 1fr}
+}
+@media (max-width:740px){
+  html{scroll-padding-top:150px}
+  .head-inner{padding:10px 14px;gap:14px;flex-wrap:wrap}
+  nav.main-nav{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px;margin-left:0}
+  nav.main-nav a{white-space:nowrap}
+  .search-box input{width:130px}
+  .hero-inner{padding:38px 14px 44px}
+  .hero-stats{gap:22px}
+  .layout{padding:28px 14px 50px}
+  .card-grid{grid-template-columns:1fr}
+  .update-list{grid-template-columns:1fr}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .steps{grid-template-columns:1fr}
+  .comment-grid{grid-template-columns:1fr}
+  .read-wrap{padding:20px 18px}
+  .news-item{grid-template-columns:74px minmax(0,1fr);gap:12px}
+  .news-item img{width:74px;height:52px}
+  .foot-top{grid-template-columns:1fr;gap:24px}
+  .notice-inner{font-size:12px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar-wrap">
+  <div class="notice">
+    <div class="notice-inner">
+      <span class="dot" aria-hidden="true"></span>
+      <span><b>本周新增 14 部</b>亚洲原创短片与 6 份纪录档案，另开放「城市夜行」专题首映预约。</span>
+      <a href="#updates">查看更新 →</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="head-inner">
+      <a class="brand" href="#top" aria-label="亚洲14xxxx 首页">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e5533d"/>
+              <stop offset="1" stop-color="#f0a05a"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="6" width="36" height="28" rx="7" fill="none" stroke="url(#lg1)" stroke-width="2.4"/>
+          <path d="M15 14.5 L26 20 L15 25.5 Z" fill="url(#lg1)"/>
+          <circle cx="33" cy="11" r="3" fill="#3fb6a8"/>
+        </svg>
+        <span class="brand-text">亚洲<span>14xxxx</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#overview">领域概览</a>
+        <a href="#featured">精选短片</a>
+        <a href="#updates">更新动态</a>
+        <a href="#categories">分类</a>
+        <a href="#deep">深度解析</a>
+        <a href="#guide">观看指南</a>
+        <a href="#faq">问答</a>
+        <a href="#comments">社区</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search-box">
+          <label for="siteSearch" class="is-hidden" style="position:absolute;left:-9999px">站内内容查找</label>
+          <input id="siteSearch" type="search" placeholder="搜索条目、类型、创作者" autocomplete="off">
+        </div>
+        <a class="btn btn-primary" href="#featured">开始观看</a>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">Asian Original Moving Image</span>
+        <h1>亚洲14xxxx</h1>
+        <p class="hero-desc">一个以亚洲原创影像为核心的视频品牌社区：剧情短片、纪录档案、创作者访谈与季度榜单同步上线，记录城市、手艺与普通人的真实切面。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#featured">浏览本季精选</a>
+          <a class="btn btn-ghost" href="#guide">第一次观看从这里开始</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,284</strong><span>在库影像条目</span></div>
+          <div><strong>326</strong><span>签约创作者</span></div>
+          <div><strong>周更 14</strong><span>新片上架节奏</span></div>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <svg viewBox="0 0 400 400" role="img" aria-label="亚洲14xxxx 影像构图：多层胶片与城市天际线">
+          <defs>
+            <linearGradient id="hg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e5533d" stop-opacity=".9"/>
+              <stop offset="1" stop-color="#f0a05a" stop-opacity=".25"/>
+            </linearGradient>
+            <linearGradient id="hg2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#3fb6a8" stop-opacity=".7"/>
+              <stop offset="1" stop-color="#3fb6a8" stop-opacity="0"/>
+            </linearGradient>
+          </defs>
+          <circle cx="200" cy="200" r="150" fill="none" stroke="#28323f" stroke-width="1.5"/>
+          <circle cx="200" cy="200" r="112" fill="none" stroke="#28323f" stroke-width="1"/>
+          <rect x="72" y="118" width="256" height="150" rx="14" fill="#151b24" stroke="#2f3b4a" stroke-width="1.6"/>
+          <rect x="90" y="136" width="220" height="114" rx="8" fill="url(#hg1)" opacity=".22"/>
+          <path d="M96 236 L130 196 L158 218 L186 172 L214 206 L246 164 L282 214 L282 250 L96 250 Z" fill="url(#hg2)"/>
+          <path d="M96 236 L130 196 L158 218 L186 172 L214 206 L246 164 L282 214" fill="none" stroke="#3fb6a8" stroke-width="2" opacity=".85"/>
+          <g fill="#e5533d">
+            <circle cx="112" cy="98" r="4"/>
+            <circle cx="288" cy="98" r="4"/>
+          </g>
+          <path d="M112 98 L288 98" stroke="#e5533d" stroke-width="1" stroke-dasharray="3 5" opacity=".5"/>
+          <path d="M186 172 L186 300" stroke="#f0a05a" stroke-width="1.2" stroke-dasharray="4 6" opacity=".55"/>
+          <circle cx="186" cy="172" r="6" fill="#f0a05a"/>
+          <circle cx="200" cy="300" r="3" fill="#93a1b1"/>
+          <text x="200" y="330" text-anchor="middle" fill="#6d7c8d" font-size="12" font-family="sans-serif" letter-spacing="3">FRAME 14 · ASIA</text>
+          <path d="M64 200 L52 200 M348 200 L336 200" stroke="#28323f" stroke-width="2"/>
+        </svg>
+        <span class="hero-tag t1"><i></i>今日首映 3 部</span>
+        <span class="hero-tag t2"><i></i>纪录档案已解封</span>
+        <span class="hero-tag t3"><i></i>创作者直播中</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+
+    <!-- LEFT CHANNEL -->
+    <aside class="side-left">
+      <div class="side-title">频道索引</div>
+      <nav class="chan-list" aria-label="频道索引">
+        <a href="#categories">剧情短片 <b>412</b></a>
+        <a href="#categories">纪录档案 <b>286</b></a>
+        <a href="#categories">城市夜行 <b>134</b></a>
+        <a href="#categories">手艺现场 <b>98</b></a>
+        <a href="#categories">创作者访谈 <b>176</b></a>
+        <a href="#categories">实验影像 <b>74</b></a>
+        <a href="#categories">音乐现场 <b>88</b></a>
+        <a href="#categories">动画短篇 <b>116</b></a>
+        <a href="#categories">饮食纪事 <b>102</b></a>
+        <a href="#categories">季度榜单 <b>36</b></a>
+      </nav>
+    </aside>
+
+    <!-- MAIN -->
+    <div class="main-col">
+
+      <!-- 1 overview -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2><span class="idx">01</span>主题领域概览</h2>
+          <p>亚洲14xxxx 所处的领域，是以短片、纪录档案与访谈为主的亚洲原创影像内容。</p>
+        </div>
+        <div class="lead-text">
+          <p><strong>亚洲14xxxx</strong> 面向的是一块介于电影节短片与流媒体剧集之间的影像地带：单集时长多在 8—35 分钟，题材横跨城市观察、手艺记录、家庭关系与实验叙事。它既不是纯粹的剧情片库，也不只是纪录片平台，而是把亚洲各地创作者在同一档期内完成的作品并置，让观众能横向比较不同城市的影像语言。</p>
+          <p>当前值得关注的方向有三类。第一类是<strong>城市夜行</strong>系列，用夜间外景记录东京、首尔、曼谷、上海四地的街区节奏，多为 12—18 分钟的单镜段落；第二类是<strong>纪录档案</strong>，把过去十年间拍摄但未公开的手艺现场、工厂搬迁、老市场拆迁素材重新剪辑归档；第三类是<strong>创作者访谈</strong>，每期约 25 分钟，聚焦一位导演或摄影师的完整工作方法。</p>
+          <p>此外，季度榜单与实验影像单元构成了评价坐标：榜单给出观众留存、完播与社区评分三项指标，实验影像单元则容纳非线性和无对白的作品。理解这套结构，比单纯按题材浏览更容易找到符合自己口味的条目。</p>
+        </div>
+      </section>
+
+      <!-- 2 featured -->
+      <section class="block" id="featured">
+        <div class="block-head">
+          <h2><span class="idx">02</span>精选短片与档案</h2>
+          <a class="more" href="#updates">全部上新 →</a>
+        </div>
+        <div class="card-grid">
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-yexing01/400/300" width="400" height="300" loading="lazy" alt="城市夜行·首尔篇夜景街拍封面">
+              <span class="badge">城市夜行</span>
+              <span class="heat">热度 9.4</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">城市夜行·首尔篇</a></h3>
+              <p class="desc">从乙支路印刷巷到汉江夜跑道，18 分钟单镜跟随一位夜班印刷工，记录街区改造前的最后一季。夜景收音是最大看点。</p>
+              <div class="tagrow"><span class="tag hot">单镜长拍</span><span class="tag">城市观察</span><span class="tag">18 分钟</span></div>
+              <div class="card-meta"><span>导演 林瑞贤</span><span>完播 87%</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-dangan02/400/300" width="400" height="300" loading="lazy" alt="老市场拆迁纪录档案封面">
+              <span class="badge">纪录档案</span>
+              <span class="heat">热度 9.1</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">老市场拆迁档案·曼谷</a></h3>
+              <p class="desc">2019 年拍摄、2026 年完成剪辑的 27 分钟纪录片，追踪一处河边市场的搬迁全过程，含 11 位摊主的同期声。</p>
+              <div class="tagrow"><span class="tag hot">长期跟拍</span><span class="tag">纪录档案</span><span class="tag">27 分钟</span></div>
+              <div class="card-meta"><span>导演 陈素帕</span><span>评分 9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-shouyi03/400/300" width="400" height="300" loading="lazy" alt="金泽漆器手艺现场封面">
+              <span class="badge">手艺现场</span>
+              <span class="heat">热度 8.8</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">金泽漆器·第十二道工序</a></h3>
+              <p class="desc">14 分钟短片只拍一道工序：莳绘的粉撒。镜头贴着漆面走，讲解以字幕呈现，适合对手工艺流程感兴趣的观众。</p>
+              <div class="tagrow"><span class="tag hot">工艺特写</span><span class="tag">手艺现场</span><span class="tag">14 分钟</span></div>
+              <div class="card-meta"><span>导演 佐藤隼</span><span>评分 8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-fangtan04/400/300" width="400" height="300" loading="lazy" alt="摄影师访谈现场封面">
+              <span class="badge">创作者访谈</span>
+              <span class="heat">热度 8.6</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">访谈：如何用一台机器拍完四季</a></h3>
+              <p class="desc">摄影指导吴静谈固定机位的取舍，围绕一部预算 8 万元的短片，拆解镜头表、光线预算与后期调色流程。</p>
+              <div class="tagrow"><span class="tag hot">方法论</span><span class="tag">创作者访谈</span><span class="tag">25 分钟</span></div>
+              <div class="card-meta"><span>嘉宾 吴静</span><span>收藏 1.2 万</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-shiyan05/400/300" width="400" height="300" loading="lazy" alt="无对白实验短片封面">
+              <span class="badge">实验影像</span>
+              <span class="heat">热度 8.3</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">无对白实验短片《潮线》</a></h3>
+              <p class="desc">11 分钟，全片无对白，用潮汐涨落对应一位渔民的日常动作。声音设计由现场实录构成，建议戴耳机观看。</p>
+              <div class="tagrow"><span class="tag hot">无对白</span><span class="tag">实验影像</span><span class="tag">11 分钟</span></div>
+              <div class="card-meta"><span>导演 黄韵</span><span>评分 8.3</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/asia14-yinshi06/400/300" width="400" height="300" loading="lazy" alt="夜市饮食纪事封面">
+              <span class="badge">饮食纪事</span>
+              <span class="heat">热度 8.9</span>
+            </div>
+            <div class="card-body">
+              <h3><a href="#featured">夜市饮食纪事·台南篇</a></h3>
+              <p class="desc">22 分钟，跟拍三家经营超过三十年的摊位，从备料拍到收摊，重点在凌晨两点之后的客流变化。</p>
+              <div class="tagrow"><span class="tag hot">夜间跟拍</span><span class="tag">饮食纪事</span><span class="tag">22 分钟</span></div>
+              <div class="card-meta"><span>导演 郑柏舟</span><span>完播 82%</span></div>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- 3 updates -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2><span class="idx">03</span>最新更新与上线动态</h2>
+          <p>近七日上架、解封与直播安排，按时间倒序排列。</p>
+        </div>
+        <div class="update-list">
+          <div class="update-item searchable"><span class="u-dot">新</span><div class="u-main"><strong><a href="#featured">《城市夜行·上海篇》第 3 集上线</a></strong><span>外滩后街至苏州河段，22 分钟，含导演音轨。</span></div><time>11-28</time></div>
+          <div class="update-item searchable"><span class="u-dot">档</span><div class="u-main"><strong><a href="#featured">纪录档案《工厂搬迁记》解封</a></strong><span>2021 年拍摄素材完成修复，新增 8 分钟未公开片段。</span></div><time>11-28</time></div>
+          <div class="update-item searchable"><span class="u-dot">播</span><div class="u-main"><strong><a href="#comments">创作者直播：短片剪辑的取舍</a></strong><span>11 月 30 日 20:00，嘉宾吴静，可提前提交问题。</span></div><time>11-27</time></div>
+          <div class="update-item searchable"><span class="u-dot">新</span><div class="u-main"><strong><a href="#featured">动画短篇《纸鸢》上架</a></strong><span>13 分钟手绘动画，讲述两代人的风筝手艺。</span></div><time>11-27</time></div>
+          <div class="update-item searchable"><span class="u-dot">榜</span><div class="u-main"><strong><a href="#ranking">第 46 周季度榜单更新</a></strong><span>《老市场拆迁档案·曼谷》升至第二，完播率 91%。</span></div><time>11-26</time></div>
+          <div class="update-item searchable"><span class="u-dot">新</span><div class="u-main"><strong><a href="#featured">音乐现场《雨夜三重奏》上线</a></strong><span>曼谷独立乐队现场，31 分钟，含彩排花絮。</span></div><time>11-26</time></div>
+          <div class="update-item searchable"><span class="u-dot">规</span><div class="u-main"><strong><a href="#faq">投稿时长上限调整为 40 分钟</a></strong><span>新规则自 12 月 1 日起生效，长片单元单独评审。</span></div><time>11-25</time></div>
+          <div class="update-item searchable"><span class="u-dot">新</span><div class="u-main"><strong><a href="#featured">《金泽漆器·第十二道工序》评论破千</a></strong><span>社区发起「一道工序」同题创作，已有 27 份投稿。</span></div><time>11-25</time></div>
+          <div class="update-item searchable"><span class="u-dot">档</span><div class="u-main"><strong><a href="#featured">《潮线》导演剪辑版上线</a></strong><span>新增 4 分钟水下段落，声音重新混录。</span></div><time>11-24</time></div>
+          <div class="update-item searchable"><span class="u-dot">新</span><div class="u-main"><strong><a href="#featured">访谈《一部短片的十次改稿》上线</a></strong><span>编剧周予谈从初稿到终稿的删减逻辑。</span></div><time>11-24</time></div>
+        </div>
+      </section>
+
+      <!-- 4 categories -->
+      <section class="block" id="categories">
+        <div class="block-head">
+          <h2><span class="idx">04</span>分类入口</h2>
+          <p>按内容类型进入对应频道，每个频道都有独立的更新节奏与评测标准。</p>
+        </div>
+        <div class="cat-grid">
+          <a class="cat-chip" href="#featured"><b>剧情短片</b><small>8—30 分钟虚构叙事</small></a>
+          <a class="cat-chip" href="#featured"><b>纪录档案</b><small>长期跟拍与历史素材</small></a>
+          <a class="cat-chip" href="#featured"><b>城市夜行</b><small>夜间街区观察系列</small></a>
+          <a class="cat-chip" href="#featured"><b>手艺现场</b><small>工序特写与匠人日常</small></a>
+          <a class="cat-chip" href="#featured"><b>创作者访谈</b><small>工作方法与创作复盘</small></a>
+          <a class="cat-chip" href="#featured"><b>实验影像</b><small>非线性、无对白作品</small></a>
+          <a class="cat-chip" href="#featured"><b>音乐现场</b><small>乐队与独奏实录</small></a>
+          <a class="cat-chip" href="#featured"><b>动画短篇</b><small>手绘与定格动画</small></a>
+        </div>
+      </section>
+
+      <!-- 5 deep read -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2><span class="idx">05</span>深度解析：亚洲短片的三条判断线</h2>
+        </div>
+        <div class="read-wrap">
+          <h3>时长与叙事密度并不成正比</h3>
+          <p>在亚洲14xxxx 的在库条目里，12 分钟与 35 分钟的作品常常承载相近的信息量。差别在于<strong>叙事密度</strong>：短的条目多用单一场景、单一动作推进，比如《金泽漆器·第十二道工序》只拍一道粉撒工序；长的条目则依靠时间跨度，比如《老市场拆迁档案·曼谷》跨越七年。判断一部短片是否值得投入时间，先看它把镜头集中在几个空间里，比看时长更有效。</p>
+
+          <h3>纪录档案的评价维度与剧情短片不同</h3>
+          <p>剧情短片看表演、调度和剧作完成度；纪录档案则更看素材的时间厚度与同期声质量。《工厂搬迁记》被反复讨论，原因不是画面精致，而是它完整保留了工人交接班的对话。社区评分体系里，纪录档案单独设置了「素材完整度」一项，与剧情片的「剧作完成度」并列但不互通。</p>
+          <ul>
+            <li>纪录档案优先看拍摄年份与剪辑年份的差值，差值越大，时间厚度通常越足。</li>
+            <li>剧情短片优先看场景数量与镜头数，场景越少越考验调度。</li>
+            <li>实验影像优先看声音设计说明，无对白作品的成败大多落在声轨上。</li>
+          </ul>
+
+          <h3>地区差异体现在节奏，而不是题材</h3>
+          <p>同一档期内，东京与曼谷的创作者都拍夜市，但节奏明显不同：前者偏好固定机位与长段落，后者更常用手持跟随和现场声。这种差异不是题材差异，而是<strong>剪辑节奏与镜头停留时长</strong>的差异。横向比较同题材条目，比纵向追一个导演更能看出各地区的影像习惯。</p>
+
+          <h3>季度榜单的参考价值与局限</h3>
+          <p>榜单由完播率、社区评分与收藏数三项加权，能反映当下关注度，但对慢热型纪录档案并不友好。一部 30 分钟的档案往往在上线三周后才进入前列，因此榜单更适合用来发现已经过验证的条目，而不是判断新片质量。</p>
+        </div>
+      </section>
+
+      <!-- 6 guide -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2><span class="idx">06</span>观看路径与消费指南</h2>
+          <p>从哪一类入手、如何判断一部条目值不值得看完，这里给出可执行的顺序。</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <h4>第一步：先看 12 分钟以内的条目</h4>
+            <p>短时长作品的信息密度高、容错率低，能在一次观看里判断出自己是否接受该地区的影像节奏，再决定是否进入 25 分钟以上的档案。</p>
+          </div>
+          <div class="step">
+            <h4>第二步：按空间而非题材筛选</h4>
+            <p>喜欢夜间街景就从「城市夜行」入手，喜欢室内工序就看「手艺现场」。空间偏好比题材偏好更能预测观看满意度。</p>
+          </div>
+          <div class="step">
+            <h4>第三步：用访谈补齐背景</h4>
+            <p>看完一部短片后接着看同一位创作者的访谈，能快速理解镜头表与预算限制，第二次观看时对调度选择的感受会明显不同。</p>
+          </div>
+          <div class="step">
+            <h4>第四步：参考完播率而非热度</h4>
+            <p>热度受上线时间影响大，完播率更能反映条目是否真的留住了观众。完播率高于 80% 的条目通常节奏稳定。</p>
+          </div>
+          <div class="step">
+            <h4>第五步：同题材横向比较两三部</h4>
+            <p>同一题材看两三部不同地区的作品，节奏差异会非常直观，这比看任何影评都更快建立判断标准。</p>
+          </div>
+          <div class="step">
+            <h4>第六步：把实验影像放到最后</h4>
+            <p>无对白与非线性作品需要更高的注意力，放在已经熟悉平台节奏之后观看，理解成本会低很多。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7 faq -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2><span class="idx">07</span>常见问题</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq">
+            <summary>亚洲14xxxx 的短片一般多久更新一次？</summary>
+            <div class="faq-a">常规节奏是每周上新 10—14 部，其中剧情短片与纪录档案交替更新；季度榜单每两周更新一次，访谈类节目固定周四上线。专题系列如「城市夜行」按城市分批释出，单一批次通常 3—5 集。</div>
+          </details>
+          <details class="faq">
+            <summary>纪录档案和剧情短片在评价标准上有什么区别？</summary>
+            <div class="faq-a">纪录档案更看素材的时间厚度与同期声完整度，剧情短片更看剧作完成度与调度。社区评分对两类分别计权，纪录档案单列「素材完整度」，因此同分作品在不同类型里并不等价。</div>
+          </details>
+          <details class="faq">
+            <summary>第一次接触，从哪个条目开始看比较好？</summary>
+            <div class="faq-a">建议从《金泽漆器·第十二道工序》或《无对白实验短片〈潮线〉》入手，两部都在 15 分钟以内、结构清楚。若更想了解地区节奏，可先看《城市夜行·首尔篇》。</div>
+          </details>
+          <details class="faq">
+            <summary>无对白实验影像一般怎么判断好坏？</summary>
+            <div class="faq-a">主要看三点：声音设计是否有独立叙事功能、镜头停留时长是否服务于情绪、画面信息是否在没有台词的情况下依然成立。三者缺一，作品容易变成风景拼贴。</div>
+          </details>
+          <details class="faq">
+            <summary>投稿短片的时长上限是多少？</summary>
+            <div class="faq-a">自 12 月 1 日起，常规单元上限调整为 40 分钟，超过 25 分钟的条目进入长片单元单独评审。动画与实验影像不受此限制，但需在提交时标注类型。</div>
+          </details>
+          <details class="faq">
+            <summary>完播率和热度哪个更能说明条目质量？</summary>
+            <div class="faq-a">完播率更稳定。热度受上线时间和推荐位影响较大，新片上线首周热度普遍偏高；完播率反映的是观众是否真的看到结尾，对判断节奏是否拖沓更有参考价值。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 8 comments -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2><span class="idx">08</span>社区评论</h2>
+          <p>来自观众对具体条目与类型的讨论，含中性评价。</p>
+        </div>
+        <div class="comment-grid">
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#e5533d">林</span><span class="c-name">林间有雾</span><span class="c-ref">评《城市夜行·首尔篇》</span></div><p>18 分钟一镜到底，后半段汉江边的收音有点糊，但整体氛围抓得很准，尤其是印刷巷那段。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#3fb6a8">陈</span><span class="c-name">陈默的胶片</span><span class="c-ref">评纪录档案</span></div><p>《老市场拆迁档案》等了两年才出正片，11 位摊主的同期声保留得很完整，这点比画面重要。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#b5442c">周</span><span class="c-name">周予不写稿</span><span class="c-ref">评访谈</span></div><p>吴静那期讲了镜头表怎么排，比很多教程实在。就是 25 分钟有点短，后面剪辑部分带过得太快。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#7c3a2b">苏</span><span class="c-name">苏打水半糖</span><span class="c-ref">评《潮线》</span></div><p>戴耳机看确实不一样，潮汐声和动作是对位的。不过无对白看久了会有点困，建议分段看。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#3a5f8a">何</span><span class="c-name">何处是岸</span><span class="c-ref">评手艺现场</span></div><p>漆器那部只拍一道工序，一开始觉得太窄，看到一半才明白重点在手的节奏，挺聪明的处理。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#8a5f3a">郑</span><span class="c-name">郑柏舟的观众</span><span class="c-ref">评饮食纪事</span></div><p>台南夜市那部凌晨两点的段落最好，前面备料部分稍显常规，但整体还是值得看完。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#5f3a8a">许</span><span class="c-name">许愿一台机器</span><span class="c-ref">评实验影像</span></div><p>实验单元的水平参差比较明显，有的确实有想法，有的就是滤镜拼贴，希望能加个说明标签。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#2f7a6a">吴</span><span class="c-name">吴静本人</span><span class="c-ref">创作者回复</span></div><p>谢谢讨论，剪辑部分确实压缩了，之后会单独做一期讲调色和素材管理，把没讲完的补上。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#a04a2a">黄</span><span class="c-name">黄韵的场记</span><span class="c-ref">评《潮线》</span></div><p>导演剪辑版多出的水下四分钟很关键，原版里渔民的动机交代得不够，新版补上了。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#3a8a6a">罗</span><span class="c-name">罗盘不指南</span><span class="c-ref">评榜单</span></div><p>季度榜单对长档案不太友好，30 分钟以上的作品通常第三周才上来，希望权重能调整一下。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#8a3a5f">叶</span><span class="c-name">叶脉与雨</span><span class="c-ref">评动画短篇</span></div><p>《纸鸢》的手绘质感很好，13 分钟节奏偏慢，但风筝起飞那段的作画值得反复看。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#5f8a3a">高</span><span class="c-name">高架桥下</span><span class="c-ref">评投稿规则</span></div><p>时长上限调到 40 分钟是好事，不过长片单元单独评审之后，评审周期好像也变长了。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#3a3a8a">沈</span><span class="c-name">沈默的收音机</span><span class="c-ref">评音乐现场</span></div><p>《雨夜三重奏》的现场收音做得比预期好，彩排花絮反而更有意思，能看到乐队怎么调音。</p></div>
+
+          <div class="comment"><div class="c-top"><span class="avatar" style="background:#8a7a3a">韩</span><span class="c-name">韩江边的猫</span><span class="c-ref">评城市夜行</span></div><p>城市夜行系列整体不错，但上海篇第 2 集的镜头有点晃，不知道是设备问题还是刻意为之。</p></div>
+
+        </div>
+      </section>
+
+      <!-- 9 news -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2><span class="idx">09</span>相关资讯</h2>
+        </div>
+        <div class="news-list">
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news01/600/400" width="600" height="400" loading="lazy" alt="城市夜行上海篇上线相关资讯配图">
+            <div><h4><a href="#featured">《城市夜行·上海篇》第 3 集上线，苏州河段首次入镜</a></h4><p><time>2026-11-28</time>该集 22 分钟，采用固定机位与手持交替，导演音轨同步开放。</p></div>
+          </article>
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news02/600/400" width="600" height="400" loading="lazy" alt="工厂搬迁记档案解封资讯配图">
+            <div><h4><a href="#featured">《工厂搬迁记》档案解封，新增 8 分钟未公开片段</a></h4><p><time>2026-11-27</time>2021 年拍摄素材完成修复，包含工人交接班的完整对话。</p></div>
+          </article>
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news03/600/400" width="600" height="400" loading="lazy" alt="投稿时长规则调整资讯配图">
+            <div><h4><a href="#faq">投稿时长上限调整为 40 分钟，长片单元单独评审</a></h4><p><time>2026-11-26</time>新规则 12 月 1 日生效，25 分钟以上作品评审周期预计延长一周。</p></div>
+          </article>
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news04/600/400" width="600" height="400" loading="lazy" alt="一道工序同题创作资讯配图">
+            <div><h4><a href="#featured">社区发起「一道工序」同题创作，27 份投稿已上线</a></h4><p><time>2026-11-25</time>受《金泽漆器》启发，要求单条作品只呈现一道完整工序。</p></div>
+          </article>
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news05/600/400" width="600" height="400" loading="lazy" alt="潮线导演剪辑版资讯配图">
+            <div><h4><a href="#featured">《潮线》导演剪辑版上线，新增水下四分钟</a></h4><p><time>2026-11-24</time>声音重新混录，原版中未交代的动机段落得到补足。</p></div>
+          </article>
+          <article class="news-item searchable">
+            <img src="https://picsum.photos/seed/asia14-news06/600/400" width="600" height="400" loading="lazy" alt="季度榜单权重调整讨论资讯配图">
+            <div><h4><a href="#ranking">第 46 周榜单公布，长档案权重问题引发讨论</a></h4><p><time>2026-11-23</time>多部 30 分钟以上作品排名靠后，社区建议调整完播率的计权方式。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 related -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2><span class="idx">10</span>相关推荐方向</h2>
+          <p>延伸方向与具体条目索引，适合在看完精选之后继续深入。</p>
+        </div>
+        <div class="rel-tags">
+          <a href="#featured">单镜长拍短片</a>
+          <a href="#featured">长期跟拍纪录档案</a>
+          <a href="#featured">夜间街区观察</a>
+          <a href="#featured">工序特写类作品</a>
+          <a href="#featured">无对白声音设计</a>
+          <a href="#featured">手绘与定格动画</a>
+          <a href="#featured">独立乐队现场实录</a>
+          <a href="#featured">创作者工作方法访谈</a>
+        </div>
+      </section>
+
+      <!-- 11 ranking -->
+      <section class="block" id="ranking">
+        <div class="block-head">
+          <h2><span class="idx">11</span>第 46 周榜单与档案时间线</h2>
+        </div>
+        <div class="card-grid" style="grid-template-columns:1fr">
+          <div class="read-wrap" style="display:grid;grid-template-columns:1.1fr .9fr;gap:34px">
+            <div>
+              <h3 style="margin-top:0">本周完播率榜</h3>
+              <ol class="rank-list" style="margin-top:6px">
+                <li><span class="num">1</span><div style="flex:1"><a href="#featured">老市场拆迁档案·曼谷</a><small>完播 91% · 纪录档案</small></div></li>
+                <li><span class="num">2</span><div style="flex:1"><a href="#featured">城市夜行·首尔篇</a><small>完播 87% · 城市夜行</small></div></li>
+                <li><span class="num">3</span><div style="flex:1"><a href="#featured">夜市饮食纪事·台南篇</a><small>完播 82% · 饮食纪事</small></div></li>
+                <li><span class="num">4</span><div style="flex:1"><a href="#featured">金泽漆器·第十二道工序</a><small>完播 79% · 手艺现场</small></div></li>
+                <li><span class="num">5</span><div style="flex:1"><a href="#featured">无对白实验短片《潮线》</a><small>完播 74% · 实验影像</small></div></li>
+              </ol>
+            </div>
+            <div>
+              <h3 style="margin-top:0">档案时间线</h3>
+              <div class="timeline" style="margin-top:10px">
+                <div class="tl-item"><div class="tl-year">2016</div><h4>首批城市观察素材开拍</h4><p>曼谷与台南两个摄制组启动长期跟拍。</p></div>
+                <div class="tl-item"><div class="tl-year">2019</div><h4>老市场拆迁拍摄完成</h4><p>累计 142 小时素材，进入长期封存。</p></div>
+                <div class="tl-item"><div class="tl-year">2023</div><h4>手艺现场单元设立</h4><p>确立「一道工序」的拍摄规范。</p></div>
+                <div class="tl-item"><div class="tl-year">2026</div><h4>档案修复与二次剪辑</h4><p>《工厂搬迁记》《老市场拆迁档案》陆续上线。</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div><!-- /main-col -->
+
+    <!-- RIGHT SIDE -->
+    <aside class="side-right">
+      <div class="side-card">
+        <h3>本周热榜</h3>
+        <ol class="rank-list">
+          <li><span class="num">1</span><div style="flex:1"><a href="#featured">老市场拆迁档案·曼谷</a><small>纪录档案 · 9.1</small></div></li>
+          <li><span class="num">2</span><div style="flex:1"><a href="#featured">城市夜行·首尔篇</a><small>城市夜行 · 9.4</small></div></li>
+          <li><span class="num">3</span><div style="flex:1"><a href="#featured">夜市饮食纪事·台南篇</a><small>饮食纪事 · 8.9</small></div></li>
+          <li><span class="num">4</span><div style="flex:1"><a href="#featured">金泽漆器·第十二道工序</a><small>手艺现场 · 8.8</small></div></li>
+          <li><span class="num">5</span><div style="flex:1"><a href="#featured">访谈：如何用一台机器拍完四季</a><small>创作者访谈 · 8.6</small></div></li>
+        </ol>
+      </div>
+
+      <div class="side-card">
+        <h3>实时更新</h3>
+        <ul class="update-mini">
+          <li><span class="u-time">12 分钟前</span><span class="u-name">《城市夜行·上海篇》第 3 集</span><span class="u-note">已上线，含导演音轨</span></li>
+          <li><span class="u-time">1 小时前</span><span class="u-name">《工厂搬迁记》档案解封</span><span class="u-note">新增 8 分钟片段</span></li>
+          <li><span class="u-time">3 小时前</span><span class="u-name">创作者直播预约开放</span><span class="u-note">11-30 20:00 吴静</span></li>
+          <li><span class="u-time">5 小时前</span><span class="u-name">第 46 周榜单更新</span><span class="u-note">完播率榜前五已刷新</span></li>
+          <li><span class="u-time">昨天</span><span class="u-name">投稿时长规则调整</span><span class="u-note">12 月 1 日起生效</span></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <h3>热门搜索</h3>
+        <div class="tagrow">
+          <span class="tag hot">城市夜行</span>
+          <span class="tag">纪录档案</span>
+          <span class="tag">单镜长拍</span>
+          <span class="tag">手艺现场</span>
+          <span class="tag">无对白短片</span>
+          <span class="tag">创作者访谈</span>
+          <span class="tag">季度榜单</span>
+        </div>
+      </div>
+    </aside>
+
+  </div><!-- /layout -->
+
+  <div id="searchFeedback" role="status" aria-live="polite"></div>
+
+</main>
+
+<footer class="site-foot">
+  <div class="foot-inner">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="#top">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="2" y="6" width="36" height="28" rx="7" fill="none" stroke="#e5533d" stroke-width="2.4"/>
+            <path d="M15 14.5 L26 20 L15 25.5 Z" fill="#f0a05a"/>
+            <circle cx="33" cy="11" r="3" fill="#3fb6a8"/>
+          </svg>
+          <span class="brand-text">亚洲<span>14xxxx</span></span>
+        </a>
+        <p>以亚洲原创影像为核心的视频品牌社区，持续收录短片、纪录档案与创作者访谈，记录城市、手艺与普通人的真实切面。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容频道</h4>
+        <a href="#categories">剧情短片</a>
+        <a href="#categories">纪录档案</a>
+        <a href="#categories">城市夜行</a>
+        <a href="#categories">手艺现场</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区与榜单</h4>
+        <a href="#comments">社区评论</a>
+        <a href="#ranking">季度榜单</a>
+        <a href="#updates">更新动态</a>
+        <a href="#news">相关资讯</a>
+      </div>
+      <div class="foot-col">
+        <h4>帮助</h4>
+        <a href="#faq">常见问题</a>
+        <a href="#guide">观看指南</a>
+        <a href="#deep">深度解析</a>
+        <a href="#related">相关推荐</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 亚洲14xxxx 影像社区 · 内容与数据均为示例说明</span>
+      <div class="fb-links">
+        <a href="#overview">品牌定位</a>
+        <a href="#faq">投稿规则</a>
+        <a href="#comments">社区规范</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var input = document.getElementById('siteSearch');
+  var feedback = document.getElementById('searchFeedback');
+  if(!input) return;
+
+  var items = Array.prototype.slice.call(document.querySelectorAll('.searchable'));
+
+  function runSearch(){
+    var q = input.value.trim().toLowerCase();
+    if(!q){
+      items.forEach(function(el){ el.classList.remove('is-hidden'); });
+      feedback.classList.remove('show');
+      feedback.textContent = '';
+      return;
+    }
+    var count = 0;
+    items.forEach(function(el){
+      var text = el.textContent.toLowerCase();
+      var hit = text.indexOf(q) !== -1;
+      el.classList.toggle('is-hidden', !hit);
+      if(hit) count++;
+    });
+    feedback.classList.add('show');
+    feedback.textContent = count > 0
+      ? '找到 ' + count + ' 条与「' + input.value.trim() + '」相关的更新动态或资讯。'
+      : '没有找到与「' + input.value.trim() + '」匹配的更新条目，可尝试「城市夜行」「纪录档案」「榜单」「漆器」等关键词。';
+  }
+
+  input.addEventListener('input', runSearch);
+  input.addEventListener('search', runSearch);
+})();
+</script>
+
+</body>
+          </html>
